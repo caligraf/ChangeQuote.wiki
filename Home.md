@@ -4,7 +4,7 @@ it's an extension that modifies the reply header.
 You can choose between 
 - the standard Thunderbird reply header
 - inserting a header with this format:
-`---- Original message -----
+`---- Original message -----\n
 Subject: something
 From: email@provider.com
 To: email@provider.com
