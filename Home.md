@@ -9,7 +9,7 @@ You can choose between
 You can install it from https://addons.thunderbird.net/fr/thunderbird/addon/changequote/
 After installing the plugin, you can configure it in the “Tools” -> “Add-on Preferences” -> “changeQuote” menu to the style you like.
 
-
+![options](https://github.com/caligraf/ChangeQuote/blob/master/optionsChangeQuote.png)
 
 
 The detailed reply header looks like this:  
