@@ -6,10 +6,19 @@ You can choose between
 - inserting a detailed reply header
 - Customized reply header.
 
-You can install it from https://addons.thunderbird.net/fr/thunderbird/addon/changequote/
+## Installation
+You can install it from https://addons.thunderbird.net/fr/thunderbird/addon/changequote/ or from add-on menu in Thunderbird:
+1. Go to addonMenu:  
+![](https://github.com/caligraf/ChangeQuote/blob/master/Wiki/addonMenu.png)
+2. search ChangeQuote:  
+![](https://github.com/caligraf/ChangeQuote/blob/master/Wiki/searchChangeQuote.png)
+3. Click on Add to Thunderbird:  
+![](https://github.com/caligraf/ChangeQuote/blob/master/Wiki/homepageChangeQuote.png)
+
+## Configuration
 After installing the plugin, you can configure it in the “Tools” -> “Add-on Preferences” -> “changeQuote” menu to the style you like.
 
-![options](https://github.com/caligraf/ChangeQuote/blob/master/optionsChangeQuote.png)
+![options](https://github.com/caligraf/ChangeQuote/blob/master/Wiki/optionsChangeQuote.png)
 
 
 The detailed reply header looks like this:  
