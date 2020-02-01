@@ -1,58 +1,65 @@
-Welcome to the ChangeQuote wiki!
+# Welcome to the ChangeQuote wiki!
 
-it's an extension that modifies the reply header.
+it's an addon for Thunderbird that modifies the reply header.
 You can choose between 
 - the standard Thunderbird reply header
-- inserting a header with this format:
+- inserting a detailed reply header
+- Customized reply header.
 
+You can install it from https://addons.thunderbird.net/fr/thunderbird/addon/changequote/
+After installing the plugin, you can configure it in the “Tools” -> “Add-on Preferences” -> “changeQuote” menu to the style you like.
+
+
+
+
+The detailed reply header looks like this:  
 ---- Original message -----  
 Subject: something  
 From: email@provider.com  
 To: email@provider.com  
 Date: 01/01/2020  
 
-- Customized reply header
-SYNTAX FOR CUSTOMIZED HEADERS
+You can customized the reply header:  
+SYNTAX FOR CUSTOMIZED HEADERS  
 
-%%1 = author 
-%%2 = recipients 
-%%3 = recipients (CC)
-%%4 = subject
-%%5 = date 
-%%6 = author (name only) 
-%%7 = author (address only)
-%%8 = recipients (name only)
-%%9 = recipients (CC - name only)
+%%1 = author  
+%%2 = recipients  
+%%3 = recipients (CC)  
+%%4 = subject  
+%%5 = date  
+%%6 = author (name only)  
+%%7 = author (address only)  
+%%8 = recipients (name only)  
+%%9 = recipients (CC - name only)  
+  
+The parts enclosed between {{ and }} are displayed just if the header inside is not null.  
+This means that a header with  
 
-The parts enclosed between {{ and }} are displayed
-just if the header inside is not null.
-This means that a header with
+To : %%2{{ and %%3}}  
 
-To : %%2{{ and %%3}} 
+will give  
 
-will give
-
-To : mail1@xxx.org (if CC is null)
-To : mail1@xxx.org and mail2@xxx.org (if CC is mail2@xxx.org)
-
-
-SYNTAX FOR CUSTOMIZED DATE FORMAT
-
-%d = day of the month, 2 digits ("01" to "31")
-%D = day of the week, textual, english, 3 letters ("Fri")
-%m = month ("01" to "12")
-%M = month, textual, english, 3 letters ("Jan")
-%Y, %y = year, 4 digits ("1999")
-%i = minutes ("00" to "59")
-%s = seconds ("00" to "59")
-%H = hour, 24-hour format ("00" to "23")
-%h = hour, 12-hour format ("01" to "12")
-%A = "AM" or "PM"
-%a = "am" or "pm"
-%e = space-filled date of month
-%z = timezone offset from UTC
+To : mail1@xxx.org (if CC is null)  
+To : mail1@xxx.org and mail2@xxx.org (if CC is mail2@xxx.org)  
 
 
-The extension has english, finnish, french, italian, german, japanese, dutch, slovak, serbian, svedish, russian, portoguese (brazilian) locales
+SYNTAX FOR CUSTOMIZED DATE FORMAT  
 
-link to original creator: https://freeshell.de/~kaosmos/changequote-en.html
+%d = day of the month, 2 digits ("01" to "31")  
+%D = day of the week, textual, english, 3 letters ("Fri")  
+%m = month ("01" to "12")  
+%M = month, textual, english, 3 letters ("Jan")  
+%Y, %y = year, 4 digits ("1999")  
+%i = minutes ("00" to "59")  
+%s = seconds ("00" to "59")  
+%H = hour, 24-hour format ("00" to "23")  
+%h = hour, 12-hour format ("01" to "12")  
+%A = "AM" or "PM"  
+%a = "am" or "pm"  
+%e = space-filled date of month  
+%z = timezone offset from UTC  
+  
+
+The extension has english, dutch, finnish, french, german, italian, japanese, russian, serbian, slovak, svedish, portoguese (brazilian) locales
+
+Link to original creator: https://freeshell.de/~kaosmos/changequote-en.html
