@@ -3,8 +3,8 @@
 it's an addon for Thunderbird that modifies the reply header.
 You can choose between 
 - the standard Thunderbird reply header
-- inserting a detailed reply header
-- Customized reply header.
+- a detailed reply header
+- a customized reply header.
 
 ## Installation
 You can install it from https://addons.thunderbird.net/fr/thunderbird/addon/changequote/ or from add-on menu in Thunderbird:
