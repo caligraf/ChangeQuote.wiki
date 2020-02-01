@@ -17,18 +17,20 @@ You can install it from https://addons.thunderbird.net/fr/thunderbird/addon/chan
 
 ## Configuration
 After installing the plugin, you can configure it in the “Tools” -> “Add-on Preferences” -> “changeQuote” menu to the style you like.
-
+![](https://github.com/caligraf/ChangeQuote/blob/master/Wiki/addonPrefrenceMenu.png)  
+  
+Configuration options:  
 ![options](https://github.com/caligraf/ChangeQuote/blob/master/Wiki/optionsChangeQuote.png)
 
 
-The detailed reply header looks like this:  
+Choose the option "Extended reply header" To have a reply header looks like this:  
 ---- Original message -----  
 Subject: something  
 From: email@provider.com  
 To: email@provider.com  
 Date: 01/01/2020  
 
-You can customized the reply header:  
+Choose the options "customized the reply header" to customize reply header:  
 SYNTAX FOR CUSTOMIZED HEADERS  
 
 %%1 = author  
