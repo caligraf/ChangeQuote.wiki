@@ -5,6 +5,14 @@ You can choose between
 - the standard Thunderbird reply header
 - a detailed reply header
 - a customized reply header.
+You can also configure some additional options:
+- close message window after reply
+- mark message as read after reply
+- reply stripping off the inline attachments
+And you choose format when the reply in a drop down menu  on reply button :
+![Drop Down Menu](https://github.com/caligraf/ChangeQuote/blob/master/Wiki/replydropdownmenu.png)
+
+version 1.5 is the first version compatible with Thunderbird 78
 
 ## Installation
 You can install it from https://addons.thunderbird.net/fr/thunderbird/addon/changequote/ or from add-on menu in Thunderbird:
