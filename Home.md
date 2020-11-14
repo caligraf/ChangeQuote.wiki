@@ -5,6 +5,7 @@ You can choose between
 - the standard Thunderbird reply header
 - a detailed reply header
 - a customized reply header.
+
 You can also configure some additional options:
 - close message window after reply
 - mark message as read after reply
