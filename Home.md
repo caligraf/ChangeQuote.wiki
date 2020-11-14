@@ -9,7 +9,8 @@ You can also configure some additional options:
 - close message window after reply
 - mark message as read after reply
 - reply stripping off the inline attachments
-And you choose format when the reply in a drop down menu  on reply button :
+
+And you can choose format (text, html ...) when reply to an email in the added drop down menu on reply button :
 ![Drop Down Menu](https://github.com/caligraf/ChangeQuote/blob/master/Wiki/replydropdownmenu.png)
 
 version 1.5 is the first version compatible with Thunderbird 78
