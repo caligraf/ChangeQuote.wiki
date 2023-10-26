@@ -15,6 +15,7 @@ And you can choose format (text, html ...) when reply to an email in the added d
 ![Drop Down Menu](https://github.com/caligraf/ChangeQuote/blob/master/Wiki/replydropdownmenu.png)
 
 version 1.5 is the first version compatible with Thunderbird 78
+version 1.7.0 is the first version compatible with Thunderbird 115
 
 ## Installation
 You can install it from https://addons.thunderbird.net/fr/thunderbird/addon/changequote/ or from add-on menu in Thunderbird:
@@ -67,9 +68,11 @@ To : mail1@xxx.org and mail2@xxx.org (if CC is mail2@xxx.org)
 SYNTAX FOR CUSTOMIZED DATE FORMAT  
 
 %d = day of the month, 2 digits ("01" to "31")  
-%D = day of the week, textual, english, 3 letters ("Fri")  
+%D = day of the week, textual, English, 3 letters ("Fri")  
+%LD = day of the week, textual, localized ("Friday")  
 %m = month ("01" to "12")  
-%M = month, textual, english, 3 letters ("Jan")  
+%M = month, textual, English, 3 letters ("Jan")  
+%M = month, textual, localized ("January")  
 %Y, %y = year, 4 digits ("1999")  
 %i = minutes ("00" to "59")  
 %s = seconds ("00" to "59")  
